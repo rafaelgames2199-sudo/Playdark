@@ -1,0 +1,214 @@
+body{
+  min-height:330vh;
+  width:90vh;
+  position: absolute;
+}
+body{
+  background-color: black;
+}
+.pixelazul{
+  width:2000px;
+  height: 6000px;
+  margin: -5px;
+  border:30px solid blue;
+}
+.logo{
+  margin: -20px;
+  margin-top: -2px;
+  margin-left: -5px;
+  height: 967px;
+}
+.pixelpreto{
+  width:1999px;
+  height: 200px;
+  margin: -5px;
+  background-color: black;
+}
+.nome{
+  color: white;
+  margin-left: 619px;
+  margin-top:-160px;
+  font-size: 120px;
+  position: absolute!;
+}
+.shellshock{
+  border: 12px solid blue;
+  border-radius: 20px;
+  height: 290px;
+  margin-left: 40px;
+  margin-top: -500pxx
+  position: fixed;
+}
+.bomb-it{
+  border: 12px solid blue;
+  border-radius: 20px;
+  height: 290px;
+  margin-left: 30px;
+  margin-top: -500pxx
+  position: fixed;
+}
+.super-mario{
+  border: 12px solid blue;
+  border-radius: 20px;
+  height: 290px;
+  margin-left: 30px;
+  margin-top: -500pxx
+  position: fixed;
+}
+.megaman{
+  border: 12px solid blue;
+  border-radius: 20px;
+  height: 290px;
+  margin-left: 30px;
+  margin-top: -500pxx
+  position: fixed;
+}
+.cat-mario{
+  border: 12px solid blue;
+  border-radius: 20px;
+  height: 290px;
+  margin-left: 30px;
+  margin-top: -500pxx
+  position: fixed;
+}
+.donkey-kong-country{
+  border: 12px solid blue;
+  border-radius: 20px;
+  height: 290px;
+  margin-left: 30px;
+  margin-top: -500pxx
+  position: fixed;
+}.steal-brainrot{
+  border: 12px solid blue;
+  border-radius: 20px;
+  height: 290px;
+  margin-left: 30px;
+  margin-top: -500pxx
+  position: fixed;
+}
+.growden{
+  border: 12px solid blue;
+  border-radius: 20px;
+  height: 290px;
+  margin-left: 30px;
+  margin-top: -500pxx
+  position: fixed;
+}
+.carball{
+  border: 12px solid blue;
+  border-radius: 20px;
+  height: 290px;
+  margin-left: 30px;
+  margin-top: -500pxx
+  position: fixed;
+}
+.chess{
+  border: 12px solid blue;
+  border-radius: 20px;
+  height: 290px;
+  margin-left: 30px;
+  margin-top: -500pxx
+  position: fixed;
+}
+
+.pixel-preto{
+  width:1999px;
+  height: 200px;
+  margin-top: 70px;
+  background-color: black;
+}
+.nome1{
+  color: white;
+  margin-left: 520px ;
+  margin-top:39px;
+  font-size: 60px;
+  position: absolute;
+}
+/* Estilos para o menu hambúrguer */
+.menu-icon {
+    display: block;
+    width: 30px;
+    height: 25px;
+  height: 500px;
+  margin-top: -190px;
+    position: relative;
+    cursor: pointer;
+    z-index: 10;
+  color: white;
+}
+
+/* Cria as três linhas do ícone */
+.menu-icon span,
+.menu-icon span::before,
+.menu-icon span::after {
+    display: block;
+    background-color: blue;
+    height: 4px;
+    width: 40%;
+  width: 30px; /* Defina a largura desejada */
+  height: 30px; /* Defina a altura desejada */
+  font-size: 40px; /* Aumenta o tamanho do texto se houver */
+  padding: 50px; 
+    position: absolute;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  color: white ;
+}
+
+.menu-icon span::before {
+    content: '';
+    top: -8px;
+}
+
+.menu-icon span::after {
+    content: '';
+    top: 8px;
+}
+
+/* Animação quando o checkbox está marcado */
+#menu-toggle:checked + .menu-icon span {
+    background-color: transparent; /* Torna a linha do meio invisível */
+}
+
+#menu-toggle:checked + .menu-icon span::before {
+    transform: rotate(45deg) translate(4px, 5px);
+}
+
+#menu-toggle:checked + .menu-icon span::after {
+    transform: rotate(-45deg) translate(4px, -5px);
+}
+
+/* Estilos do menu de navegação */
+.menu {
+    list-style: none;
+    padding: 30;
+    margin: 30;
+    position: fixed; /* ou absolute, dependendo do layout */
+    top: 2000px;  
+  left:1690px;
+    right:;
+    width: 0;
+    background-color: black;
+  color: white;
+    transition: all 0.5s ease-in-out;
+    overflow: hidden;
+    z-index: 5;
+  position: absolute;
+}
+
+.menu li {
+  color : white ;
+    margin: 20px 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+  
+    font-size: 60px;
+}
+
+/* Abre o menu quando o checkbox está marcado */
+#menu-toggle:checked ~ .menu {
+    width: 250px; /* Largura do menu quando aberto */
+}
